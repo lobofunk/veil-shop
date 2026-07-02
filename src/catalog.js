@@ -1,0 +1,171 @@
+// Platzhalter-Katalog für den Demo-Shop (dunkel / Goth-lite).
+// `image` = Stock-Produktfoto in public/products/ (Pexels, frei nutzbar).
+// Fehlt ein Bild, fällt der Shop auf die SVG-Illustration (GarmentArt) zurück.
+// Texte sind Platzhalter; Preise/Texte/Farben können frei angepasst werden.
+
+export const BRAND = "veil";
+export const FREE_SHIPPING = 150;
+
+export const CATEGORIES = ["Alle", "Oberteile", "Outerwear", "Hosen", "Accessoires"];
+
+export const SIZES = ["XS", "S", "M", "L", "XL", "XXL"];
+
+export const SIZE_CHART = [
+  { size: "XS", chest: 44, length: 66 },
+  { size: "S", chest: 47, length: 68 },
+  { size: "M", chest: 50, length: 70 },
+  { size: "L", chest: 53, length: 72 },
+  { size: "XL", chest: 56, length: 74 },
+  { size: "XXL", chest: 59, length: 76 },
+];
+
+// Promo-Codes (Sandbox)
+export const PROMOS = {
+  GOTH10: 0.1,
+  NIGHT15: 0.15,
+};
+
+const colors = (...arr) => arr.map(([name, hex]) => ({ name, hex }));
+
+export const PRODUCTS = [
+  {
+    id: "aschegrau-tee",
+    image: "/products/aschegrau-tee.jpg",
+    name: "Aschegrau Tee",
+    type: "tee",
+    category: "Oberteile",
+    price: 45,
+    colors: colors(["Onyx", "#17171b"], ["Asche", "#3a3a40"]),
+    sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+    soldOut: [],
+    badge: "Neu",
+    material: "Schwergewicht-Jersey, 240 g/m²",
+    desc: "Schwerer Single-Jersey mit weichem Fall. Schlicht, blickdicht, alltagstauglich.",
+  },
+  {
+    id: "schatten-longsleeve",
+    image: "/products/schatten-longsleeve.jpg",
+    name: "Schatten Longsleeve",
+    type: "tee",
+    category: "Oberteile",
+    price: 59,
+    colors: colors(["Tinte", "#0e0e12"]),
+    sizes: ["S", "M", "L", "XL"],
+    soldOut: ["XL"],
+    badge: null,
+    material: "Bio-Baumwolle, 210 g/m²",
+    desc: "Langer Schnitt mit angesetzten Bündchen. Fällt locker, ohne zu schlabbern.",
+  },
+  {
+    id: "nebel-hoodie",
+    image: "/products/nebel-hoodie.jpg",
+    name: "Nebel Hoodie",
+    type: "hoodie",
+    category: "Oberteile",
+    price: 89,
+    colors: colors(["Rauch", "#15151a"], ["Schiefer", "#2a2730"]),
+    sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+    soldOut: [],
+    badge: "Bestseller",
+    material: "Brushed Fleece, 380 g/m²",
+    desc: "Doppelt gefütterte Kapuze, gebürstetes Innenfutter. Schwer und warm.",
+  },
+  {
+    id: "dorn-zip-hoodie",
+    image: "/products/dorn-zip-hoodie.jpg",
+    name: "Dorn Zip-Hoodie",
+    type: "hoodie",
+    category: "Oberteile",
+    price: 99,
+    colors: colors(["Pech", "#101014"]),
+    sizes: ["S", "M", "L", "XL"],
+    soldOut: [],
+    badge: null,
+    material: "Organic Fleece, 360 g/m²",
+    desc: "Durchgehender Zip mit mattem Metallreißverschluss. Schmal geschnitten.",
+  },
+  {
+    id: "veil-mantel",
+    image: "/products/veil-mantel.jpg",
+    name: "Veil Mantel",
+    type: "jacket",
+    category: "Outerwear",
+    price: 189,
+    colors: colors(["Mitternacht", "#0c0c0f"]),
+    sizes: ["S", "M", "L", "XL"],
+    soldOut: ["S"],
+    badge: null,
+    material: "Wollmischung, wasserabweisend",
+    desc: "Langer Mantel mit hohem Kragen. Strenge Linie, fällt schwer über die Schulter.",
+  },
+  {
+    id: "obsidian-bomber",
+    image: "/products/obsidian-bomber.jpg",
+    name: "Obsidian Bomber",
+    type: "jacket",
+    category: "Outerwear",
+    price: 149,
+    colors: colors(["Obsidian", "#121216"], ["Graphit", "#23232a"]),
+    sizes: ["XS", "S", "M", "L", "XL"],
+    soldOut: [],
+    badge: null,
+    material: "Technisches Nylon, gefüttert",
+    desc: "Klassischer Bomber-Schnitt mit gerippten Bündchen und mattem Finish.",
+  },
+  {
+    id: "asche-cargo",
+    image: "/products/asche-cargo.jpg",
+    name: "Asche Cargo",
+    type: "pants",
+    category: "Hosen",
+    price: 119,
+    colors: colors(["Ruß", "#17171b"], ["Beton", "#34343c"]),
+    sizes: ["S", "M", "L", "XL", "XXL"],
+    soldOut: [],
+    badge: null,
+    material: "Baumwoll-Ripstop",
+    desc: "Weiter Cargo mit verstärkten Taschen. Sitzt tief, läuft gerade aus.",
+  },
+  {
+    id: "relikt-jeans",
+    image: "/products/relikt-jeans.jpg",
+    name: "Relikt Jeans",
+    type: "pants",
+    category: "Hosen",
+    price: 109,
+    colors: colors(["Nachtblau", "#1a1c22"]),
+    sizes: ["S", "M", "L", "XL"],
+    soldOut: [],
+    badge: "Neu",
+    material: "13 oz Selvedge-Denim",
+    desc: "Roher Selvedge-Denim, der mit der Zeit deine eigene Patina annimmt.",
+  },
+  {
+    id: "rabe-cap",
+    image: "/products/rabe-cap.jpg",
+    name: "Rabe Cap",
+    type: "cap",
+    category: "Accessoires",
+    price: 35,
+    colors: colors(["Krähe", "#0e0e11"], ["Stein", "#2b2b31"]),
+    sizes: ["Einheit"],
+    soldOut: [],
+    badge: null,
+    material: "Gewaschene Baumwolle",
+    desc: "Ungefütterte 6-Panel-Cap mit gebogenem Schirm und Metallschließe.",
+  },
+  {
+    id: "vesper-tote",
+    image: "/products/vesper-tote.jpg",
+    name: "Vesper Tote",
+    type: "bag",
+    category: "Accessoires",
+    price: 39,
+    colors: colors(["Teer", "#141418"]),
+    sizes: ["Einheit"],
+    soldOut: [],
+    badge: null,
+    material: "Schweres Canvas, 16 oz",
+    desc: "Großer Shopper aus schwerem Canvas mit verstärkten Gurten.",
+  },
+];
